@@ -1,5 +1,7 @@
 # 解决 Antigravity Google 登录失败的详细指南
 
+[![License: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-254cc4)](./LICENSE)
+
 如果在使用 Antigravity 时点击 "Sign in with Google" 没有反应或无法跳转，请按照以下步骤手动完成授权。
 
 ## 步骤 1：启动 Antigravity 调试模式
@@ -80,3 +82,9 @@ Write-Host $url
 PowerShell 会打印出完整的长链接。请**复制该链接**手动粘贴到浏览器地址栏访问即可。
 
 > **提示**：此方法因使用系统默认浏览器进行验证，经测试在部分网络受限环境（如大陆白名单模式）下也能顺利通过，无需额外配置代理。
+
+---
+
+## 许可证
+
+本项目采用 [MITNC-1.0](./LICENSE) 许可证。
